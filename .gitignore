@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+medshield-edge-ai/node_modules/
+medshield-edge-ai/dist/
+network_monitor_project/__pycache__/
+network_monitor_project/*.pyc
+network_monitor_project/.env
+docs/*.swp
