@@ -101,8 +101,9 @@ npm run dev
 
 | Role | Person | Responsibilities |
 | :--- | :--- | :--- |
-| **🔒 Cybersecurity Lead** | **Cyber Team** | Packet sniffing, Firewall automation, TLS analysis |
-| **💻 Full-Stack Developer** | **Dev Team** | AI Implementation, Dashboard API, System Integration |
+| **🔒 Cybersecurity Lead** | **Kunal** | Packet sniffing, Firewall automation, TLS analysis |
+| **🤖 AI Lead** | **Vanshika** | Anomaly detection algorithms, ML feature pipeline |
+| **💻 Full-Stack Developer** | **Parikshit (BuckyBanaz)** | Dashboard API, System Integration, Database & Frontend |
 
 ---
 
